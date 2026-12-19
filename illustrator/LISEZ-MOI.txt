@@ -1,0 +1,37 @@
+BILLY CRÉATION – FICHIERS POUR ADOBE ILLUSTRATOR
+================================================
+
+1) INSTALLER LES POLICES (une seule fois, AVANT d'ouvrir les fichiers)
+   Dossier "polices" : double-cliquez sur chaque fichier > Installer.
+   - Cormorant Garamond (Bold, SemiBold, Medium, Medium Italic)
+   - Montserrat (Regular, SemiBold, Bold)
+   - Great Vibes (écriture manuscrite du nom)
+   Polices gratuites, licence libre SIL OFL (fichiers OFL-*.txt).
+
+2) OUVRIR DANS ILLUSTRATOR
+   Fichier > Ouvrir > attestation-modele.svg  (ou attestation-mariama-cire.svg)
+   Puis Fichier > Enregistrer sous > Adobe Illustrator (.ai).
+   Format : A4 paysage (297 x 210 mm). Tout est vectoriel.
+
+3) MODIFIER
+   Tous les textes sont modifiables (outil Texte T).
+   Les éléments sont rangés en groupes nommés : Fond, Motif-perles,
+   Coins-decoratifs, Cadre, Logo-Billy-Creation, Numero, Titre, Mention,
+   Nom-participante, Texte-formation, Modeles, Signatures, Sceau.
+   -> Pour une nouvelle participante : changez seulement le texte du nom
+      et le N° (BC-2026-002, 003...).
+   Chiffres : si les chiffres de "2026" paraissent "anciens" (2 0 2 6 de
+   tailles différentes), sélectionnez le texte > Fenêtre > Texte >
+   OpenType > Chiffres : "Chiffres alignés tabulaires/proportionnels".
+
+4) IMPRESSION
+   Les fichiers .pdf sont prêts pour l'imprimeur (polices incluses).
+   Pour l'imprimeur depuis Illustrator : Texte > Vectoriser (Ctrl+Maj+O)
+   puis exporter en PDF, et choisir un papier épais 250-300 g (ivoire
+   ou blanc nacré pour un rendu luxe ; dorure à chaud possible sur le
+   sceau et les filets dorés).
+
+5) LOGO
+   logo-billy-creation.svg : votre logo redessiné en vectoriel
+   (78 perles en cercles, 3 couleurs : brun #2A1F1B, or #B88C36,
+   terracotta #A04B31). Agrandissable à l'infini sans perte.
